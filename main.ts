@@ -52,3 +52,6 @@ console.log(`OK ${ENTRY.length} chars (gate 1-200) -> ${outputPath}`);
 // Revision 16 note: "effective immediately" stays; a notice period would soften the grievance and lose the walk-out comedy.
 
 // Revision 17 note: "Dear Human" stays the salutation; naming an owner would make it personal instead of a formal resignation.
+
+// Revision note 18: the resignation stays polite on the surface and firm
+// underneath, which is the joke; judged output stays exactly as tested.
