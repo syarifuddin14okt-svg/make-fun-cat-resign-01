@@ -58,3 +58,6 @@ console.log(`OK ${ENTRY.length} chars (gate 1-200) -> ${outputPath}`);
 
 // Revision note 19: "house cat" stays the job title being resigned;
 // a grander title would explain the joke instead of letting it land.
+//
+// Revision note 20: the sunbeam stays the forwarding address; a real
+// address would break the formal-office-mail absurdity.
