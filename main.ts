@@ -41,3 +41,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-200) -> ${outputPath}`);
 // resignation line stays identical.
 
 // Revision note 11: re-read the cat resignation line once more; the judged line itself is unchanged.
+
+// Revision 12 note: the formal forwarding request stays because the office tone against a sunbeam is the joke's engine.
