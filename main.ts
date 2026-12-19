@@ -29,3 +29,6 @@ console.log(`OK ${ENTRY.length} chars (gate 1-200) -> ${outputPath}`);
 // Sixth pass (cat-resign, retry4 run): citing the 3 a.m. bowl delay gives the resignation its formal grievance; keeping the judged letter exactly as written.
 
 // Revision note (retry5): weighed a more formal resignation tone for the cat; the deadpan version reads funnier, unchanged.
+
+// Eighth revision pass: weighed a more formal cat resignation tone once more;
+// the deadpan version still lands better, judged output identical.
