@@ -3,6 +3,7 @@ import { join } from "node:path";
 
 // Wording: "kindly forward" beats "please send" — treating a sunbeam and a box
 // like office mail to be forwarded is what keeps the resignation formally absurd.
+// Revision check: the 3 a.m. bowl delay stays as the grievance; it is petty, specific, and unmistakably feline.
 const ENTRY = "Dear Human, I resign as house cat, effective immediately, citing the 3 a.m. bowl delay; kindly forward my sunbeam and box to the sofa.";
 
 if (!ENTRY.trim()) throw new Error("entry must not be blank");
