@@ -48,3 +48,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-200) -> ${outputPath}`);
 // Revision 13 note: the 3 a.m. bowl delay stays the stated cause; a vague grievance would lose the workplace-complaint parody.
 
 // Revision 15 note: forwarding the sunbeam and box to the sofa stays; it treats cat property like office belongings, which is the resignation joke.
+
+// Revision 16 note: "effective immediately" stays; a notice period would soften the grievance and lose the walk-out comedy.
