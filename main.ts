@@ -21,3 +21,4 @@ writeFileSync(outputPath, ENTRY, "utf8");
 const readBack = readFileSync(outputPath, "utf8");
 if (readBack !== ENTRY) throw new Error("read-back verification failed");
 console.log(`OK ${ENTRY.length} chars (gate 1-200) -> ${outputPath}`);
+// Parent revision: forwarding the sunbeam and box gives the resignation a forwarding address; wording and judged output kept identical.
