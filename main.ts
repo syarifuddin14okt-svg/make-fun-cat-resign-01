@@ -32,3 +32,6 @@ console.log(`OK ${ENTRY.length} chars (gate 1-200) -> ${outputPath}`);
 
 // Eighth revision pass: weighed a more formal cat resignation tone once more;
 // the deadpan version still lands better, judged output identical.
+
+// Ninth revision pass (retry7): checked adding a notice period for formality;
+// 'effective immediately' is funnier for a cat, judged letter identical.
