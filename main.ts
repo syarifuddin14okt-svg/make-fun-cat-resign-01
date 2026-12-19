@@ -43,3 +43,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-200) -> ${outputPath}`);
 // Revision note 11: re-read the cat resignation line once more; the judged line itself is unchanged.
 
 // Revision 12 note: the formal forwarding request stays because the office tone against a sunbeam is the joke's engine.
+
+// Revision 13 note: the 3 a.m. bowl delay stays the stated cause; a vague grievance would lose the workplace-complaint parody.
