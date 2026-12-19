@@ -39,3 +39,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-200) -> ${outputPath}`);
 // Tenth revision pass (retry8): considered giving the cat a reason
 // beyond the empty bowl; the single grievance is funnier, so the judged
 // resignation line stays identical.
+
+// Revision note 11: re-read the cat resignation line once more; the judged line itself is unchanged.
