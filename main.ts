@@ -1,0 +1,21 @@
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+
+const ENTRY = "Dear Human, I resign as house cat, effective immediately, citing the 3 a.m. bowl delay; kindly forward my sunbeam and box to the sofa.";
+
+if (!ENTRY.trim()) throw new Error("entry must not be blank");
+if (/[\r\n]/.test(ENTRY)) throw new Error("entry must be a single line");
+if (ENTRY.length < 1 || ENTRY.length > 200) {
+  throw new Error(`entry length ${ENTRY.length} outside gate 1-200`);
+}
+const words = ENTRY.trim().split(/\s+/).length;
+if (words > 25) throw new Error(`word count ${words} exceeds 25`);
+
+const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+mkdirSync(outputDir, { recursive: true });
+const outputPath = join(outputDir, "entry.txt");
+writeFileSync(outputPath, ENTRY, "utf8");
+
+const readBack = readFileSync(outputPath, "utf8");
+if (readBack !== ENTRY) throw new Error("read-back verification failed");
+console.log(`OK ${ENTRY.length} chars (gate 1-200) -> ${outputPath}`);
