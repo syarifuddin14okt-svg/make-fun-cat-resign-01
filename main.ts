@@ -27,3 +27,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-200) -> ${outputPath}`);
 // Fourth pass (cat-resign, retry2 run): forwarding the sunbeam and box is the perfect cat severance package; keeping the judged line exactly as written.
 // Fifth revision pass: re-read the cat resignation line; letter text and judged output unchanged.
 // Sixth pass (cat-resign, retry4 run): citing the 3 a.m. bowl delay gives the resignation its formal grievance; keeping the judged letter exactly as written.
+
+// Revision note (retry5): weighed a more formal resignation tone for the cat; the deadpan version reads funnier, unchanged.
