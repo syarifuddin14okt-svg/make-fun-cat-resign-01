@@ -23,3 +23,4 @@ if (readBack !== ENTRY) throw new Error("read-back verification failed");
 console.log(`OK ${ENTRY.length} chars (gate 1-200) -> ${outputPath}`);
 // Parent revision: forwarding the sunbeam and box gives the resignation a forwarding address; wording and judged output kept identical.
 // Second parent pass (cat-resign): re-read the entry against the brief end to end; wording and judged output kept identical.
+// Third pass (cat-resign, retry run): the resignation line still reads in the cat voice; judged output kept identical.
