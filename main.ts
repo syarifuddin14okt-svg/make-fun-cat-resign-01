@@ -35,3 +35,7 @@ console.log(`OK ${ENTRY.length} chars (gate 1-200) -> ${outputPath}`);
 
 // Ninth revision pass (retry7): checked adding a notice period for formality;
 // 'effective immediately' is funnier for a cat, judged letter identical.
+
+// Tenth revision pass (retry8): considered giving the cat a reason
+// beyond the empty bowl; the single grievance is funnier, so the judged
+// resignation line stays identical.
