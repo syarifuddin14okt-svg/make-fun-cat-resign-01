@@ -50,3 +50,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-200) -> ${outputPath}`);
 // Revision 15 note: forwarding the sunbeam and box to the sofa stays; it treats cat property like office belongings, which is the resignation joke.
 
 // Revision 16 note: "effective immediately" stays; a notice period would soften the grievance and lose the walk-out comedy.
+
+// Revision 17 note: "Dear Human" stays the salutation; naming an owner would make it personal instead of a formal resignation.
